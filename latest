@@ -1,0 +1,9 @@
+{
+  "tag": "v1.2.0-deself.1",
+  "name": "v1.2.0-deself.1",
+  "publishedAt": "2026-12-29T14:15:33Z",
+  "notes": "去自建化改造版（基于 1.2.0 移植版语义）：蓝牙/数字钥匙改为本地实现，不再依赖作者服务器；移除进 App 答题验证；更新分发改由本仓库提供；车型识别本地映射；逆地理编码改用公共服务。注意：恢复码轮换功能随服务端移除而停用；蓝牙钥匙需实机验证。",
+  "assets": [
+    {"name": "hajirui-1.2.0-deself-debug.apk", "size": 19103126, "sha256": "fc9240a38b5c5dac97fb314703ed8cbfbcc140e5f2ddbd94d0e050de76d057df", "url": "apk/hajirui-1.2.0-deself-debug.apk"}
+  ]
+}
