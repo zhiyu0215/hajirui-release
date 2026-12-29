@@ -1,9 +1,9 @@
 {
-  "tag": "v1.2.0-deself.1",
-  "name": "v1.2.0-deself.1",
-  "publishedAt": "2026-12-29T14:15:33Z",
-  "notes": "去自建化改造版（基于 1.2.0 移植版语义）：蓝牙/数字钥匙改为本地实现，不再依赖作者服务器；移除进 App 答题验证；更新分发改由本仓库提供；车型识别本地映射；逆地理编码改用公共服务。注意：恢复码轮换功能随服务端移除而停用；蓝牙钥匙需实机验证。",
+  "tag": "v1.2.0-deself.2",
+  "name": "v1.2.0-deself.2",
+  "publishedAt": "2026-12-30T02:15:00Z",
+  "notes": "修复打开即闪退：重建工程时 152 个枚举被降级为伪枚举（含启动期 ProcessLifecycleInitializer 触发的 bc2 ClassCastException），已全部按原始字节码恢复为真枚举并重新编译。功能与 v1.2.0-deself.1 一致。",
   "assets": [
-    {"name": "hajirui-1.2.0-deself-debug.apk", "size": 19103126, "sha256": "fc9240a38b5c5dac97fb314703ed8cbfbcc140e5f2ddbd94d0e050de76d057df", "url": "apk/hajirui-1.2.0-deself-debug.apk"}
+    {"name": "hajirui-1.2.0-deself-debug2.apk", "size": 19105158, "sha256": "f5014e2fea3bed2ed7a9b04be93efe7574a9cb5524f7075417313dc6d1b667ed", "url": "apk/hajirui-1.2.0-deself-debug2.apk"}
   ]
 }
