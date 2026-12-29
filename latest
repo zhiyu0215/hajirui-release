@@ -1,9 +1,9 @@
 {
-  "tag": "v1.2.0-deself.2",
-  "name": "v1.2.0-deself.2",
-  "publishedAt": "2026-12-30T02:15:00Z",
-  "notes": "修复打开即闪退：重建工程时 152 个枚举被降级为伪枚举（含启动期 ProcessLifecycleInitializer 触发的 bc2 ClassCastException），已全部按原始字节码恢复为真枚举并重新编译。功能与 v1.2.0-deself.1 一致。",
+  "tag": "v1.2.0-deself.3",
+  "name": "v1.2.0-deself.3",
+  "publishedAt": "2026-12-30T04:35:00Z",
+  "notes": "修复打开即闪退（第二处）：jadx 类合并产物中 55 个类的合成判别字段在构造器中未赋值（含启动期 emoji2 初始化触发的 mv0 空指针），已全部按原始字节码恢复构造器赋值并重新编译。功能与 v1.2.0-deself.2 一致。",
   "assets": [
-    {"name": "hajirui-1.2.0-deself-debug2.apk", "size": 19105158, "sha256": "f5014e2fea3bed2ed7a9b04be93efe7574a9cb5524f7075417313dc6d1b667ed", "url": "apk/hajirui-1.2.0-deself-debug2.apk"}
+    {"name": "hajirui-1.2.0-deself-debug3.apk", "size": 19105658, "sha256": "678d13159b0cc10833764bf6848b702725066aadb6957828c8e5396514d6f4b1", "url": "apk/hajirui-1.2.0-deself-debug3.apk"}
   ]
 }
