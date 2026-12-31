@@ -1,9 +1,9 @@
 {
-  "tag": "v1.2.0-deself.3",
-  "name": "v1.2.0-deself.3",
-  "publishedAt": "2026-12-30T04:35:00Z",
-  "notes": "修复打开即闪退（第二处）：jadx 类合并产物中 55 个类的合成判别字段在构造器中未赋值（含启动期 emoji2 初始化触发的 mv0 空指针），已全部按原始字节码恢复构造器赋值并重新编译。功能与 v1.2.0-deself.2 一致。",
+  "tag": "v1.2.2-deself.1",
+  "name": "v1.2.2-deself.1",
+  "publishedAt": "2026-12-31T23:11:50Z",
+  "notes": "上游 1.2.2 移植第一批（修复类）：重建 SNB 蓝牙钥匙接收链路（原空壳导致 SNB 帧被静默丢弃）并叠加 1.2.2 防御；新增 SNB 发送侧标定校验（非 32 字节安全跳过）；备车出行登录过期提示。全部改动经 1.2.0 基线字节码逐寄存器核验，0x9002 条件字节偏移等 2 处重建笔误已修正。免密/记住时段子系统为架构级重构，本版保持 1.2.0 现状，留功能批评估。",
   "assets": [
-    {"name": "hajirui-1.2.0-deself-debug3.apk", "size": 19105658, "sha256": "678d13159b0cc10833764bf6848b702725066aadb6957828c8e5396514d6f4b1", "url": "apk/hajirui-1.2.0-deself-debug3.apk"}
+    {"name": "hajirui-1.2.2-deself-debug.apk", "size": 19111154, "sha256": "d130fe7a53b199bf039f0bbb6c9cdaf0d667312faeb4cc74f61ed258b43b121b", "url": "apk/hajirui-1.2.2-deself-debug.apk"}
   ]
 }
