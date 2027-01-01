@@ -1,9 +1,9 @@
 {
-  "tag": "v1.2.2-deself.1",
-  "name": "v1.2.2-deself.1",
-  "publishedAt": "2026-12-31T23:11:50Z",
-  "notes": "上游 1.2.2 移植第一批（修复类）：重建 SNB 蓝牙钥匙接收链路（原空壳导致 SNB 帧被静默丢弃）并叠加 1.2.2 防御；新增 SNB 发送侧标定校验（非 32 字节安全跳过）；备车出行登录过期提示。全部改动经 1.2.0 基线字节码逐寄存器核验，0x9002 条件字节偏移等 2 处重建笔误已修正。免密/记住时段子系统为架构级重构，本版保持 1.2.0 现状，留功能批评估。",
+  "tag": "v1.2.3-deself.1",
+  "name": "v1.2.3-deself.1",
+  "publishedAt": "2027-01-02T01:12:00+08:00",
+  "notes": "上游 1.2.3 移植：SNB 蓝牙钥匙标定长度自适应（1..255 字节，收发双侧，替换 32 字节硬限，非 32 字节标定车型的识别问题此版修复）、Ingeek 激活容错与版本字段、序列化器扩展。全部改动经 1.2.3 字节码逐段核验；车窗通风/空调遥控经实核上游无语义增量免移植。removeBond 重试与准入/权益/反馈页留决策。",
   "assets": [
-    {"name": "hajirui-1.2.2-deself-debug.apk", "size": 19111154, "sha256": "d130fe7a53b199bf039f0bbb6c9cdaf0d667312faeb4cc74f61ed258b43b121b", "url": "apk/hajirui-1.2.2-deself-debug.apk"}
+    {"name": "hajirui-1.2.3-deself-debug.apk", "size": 19111726, "sha256": "75255b1b3fa8097b5fbaafe1e0e1c3e0cbd5f243807483e91f7b3ec62bf275b4", "url": "apk/hajirui-1.2.3-deself-debug.apk"}
   ]
 }
